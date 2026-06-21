@@ -857,7 +857,7 @@ private:
         return QStringLiteral("\"%1\"").arg(escaped);
     }
 
-    QSqlDatabase m_database;
+    mutable QSqlDatabase m_database;
     TableMapping<TEntity> m_mapping;
 };
 } // namespace IOTechi::Database
